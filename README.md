@@ -45,8 +45,8 @@ This project provides a simple web form for managers to record employee payment 
 
 ## 🔗 Demo
 
-  * **Web Form**: [https://script.google.com/macros/s/AKfycbwrS5JoCp4L0MHcTiN5SJAhBMn5NpUXTh-0MY-VpE4pg0pO9XQxeODy2457oR15ZG7P/exec](https://script.google.com/macros/s/AKfycbwrS5JoCp4L0MHcTiN5SJAhBMn5NpUXTh-0MY-VpE4pg0pO9XQxeODy2457oR15ZG7P/exec)
-  * **Google Sheet**: [https://docs.google.com/spreadsheets/d/1fU0FF7bLuUG65OPDJeKuxJyn2oP433KfJa7bGEjU4Vs/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1fU0FF7bLuUG65OPDJeKuxJyn2oP433KfJa7bGEjU4Vs/edit?usp=sharing)
+  * **Web Form**: [https://script.google.com/macros/s/AKfycbyHS5e0wt_VPMoqp1CJkllReedSsw2rwHuYhmd_-RrMCN_NYqIoVaeWN-p5xf8M6rhtaw/exec](https://script.google.com/macros/s/AKfycbyHS5e0wt_VPMoqp1CJkllReedSsw2rwHuYhmd_-RrMCN_NYqIoVaeWN-p5xf8M6rhtaw/exec)
+  * **Google Sheet**: [https://docs.google.com/spreadsheets/d/1D7-6Rp8XfRBBuT7-ZQSNPfoY1o857mBld15Ic_m0OxE/edit?gid=0#gid=0](https://docs.google.com/spreadsheets/d/1D7-6Rp8XfRBBuT7-ZQSNPfoY1o857mBld15Ic_m0OxE/edit?gid=0#gid=0)
 
 After entering data in the web form, check the Google Sheet to see the results.
 
